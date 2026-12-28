@@ -7,3 +7,25 @@ body {
     display: flex;
     justify-content: space-between;
 }
+table,th,td {
+    width: 800px;
+    border-top:  1px solid black;
+    border-bottom:  1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table td {
+   text-align: center;
+}
+.sub {
+    
+    display: flex;
+    justify-content: right;
+    padding-right: 10px;
+}
+.sub .sub-h {
+    margin-right: 150px;
+}
+.vip {
+    border-bottom: 1px solid black;
+}
