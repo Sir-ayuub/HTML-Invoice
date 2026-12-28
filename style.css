@@ -1,0 +1,9 @@
+body {
+    width: 800px;
+    margin: auto;
+  
+}
+#header {
+    display: flex;
+    justify-content: space-between;
+}
